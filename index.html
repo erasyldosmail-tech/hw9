@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        background-color: white;
+        display: flex;
+        align-items: center;
+        min-height: 100vh;
+        flex-direction: column;
+      }
+      .group {
+        margin-top: 200px;
+        text-align: center;
+      }
+      .teal {
+        background-color: rgb(61, 147, 147);
+        color: white;
+        border: none;
+        border-radius: 30px;
+        padding: 10px;
+        padding-left: 20px;
+        padding-right: 20px;
+      }
+      .teal2 {
+        color: rgb(80, 189, 189);
+      }
+      .viol {
+        background-color: rgb(97, 35, 97);
+        color: white;
+        border: none;
+        border-radius: 30px;
+        padding: 10px;
+        padding-left: 20px;
+        padding-right: 20px;
+      }
+      .glava {
+        font-size: 50px;
+      }
+      .knopka {
+        background-color: white;
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        margin-top: 200px;
+      }
+      .photki {
+        display: flex;
+        gap: 25px;
+        margin-top: 50px;
+      }
+      .photo {
+        height: 250px;
+        width: 250px;
+        border-radius: 5px;
+      }
+      .group2 {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+      }
+      h4 {
+        font-size: 30px;
+      }
+      .cvet {
+        color: rgb(61, 147, 147);
+      }
+      .neznaiu {
+        background-color: rgb(80, 189, 189);
+        width: 100%;
+        padding: 0;
+        margin-top: 100px;
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        justify-content: flex-end;
+        min-height: 400px;
+      }
+      .img {
+        position: relative;
+        width: 100%;
+      }
+      .text {
+        position: absolute;
+        z-index: 1;
+        color: white;
+        padding: 60px 50px;
+        max-width: 50%;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        margin-top: 100px;
+        gap: 200px;
+        margin-right: 400px;
+      }
+      p {
+        margin-top: 20px;
+      }
+      button {
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <header><img src="logo.svg" /></header>
+
+    <div class="group">
+      <h1 class="glava">Group Chat <br />for Everyone</h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat.</p>
+
+      <div class="knopki">
+        <button class="teal">Download<span class="teal2">v1.3</span></button>
+
+        <button class="viol">What is it?</button>
+      </div>
+    </div>
+    <button class="knopka">01</button>
+    <div class="photki">
+      <img src="image-man-texting.jpg" alt="" class="photo" />
+      <img src="image-men-in-meeting.jpg" alt="" class="photo" />
+      <img src="image-woman-in-videocall.jpg" alt="" class="photo" />
+      <img src="image-women-videochatting.jpg" alt="" class="photo" />
+    </div>
+    <div class="group2">
+      <h6><span class="cvet">Lorem ipsum dolor sit.</span></h6>
+
+      <h4>
+        Lorem ipsum, dolor sit amet <br />
+        consectetur adipisicing.
+      </h4>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed, labore
+        <br />
+        dolore. Autem earum ducimus eveniet, quam voluptatibus <br />
+        repellendus vitae aliquam.
+      </p>
+    </div>
+
+    <button class="knopka">02</button>
+
+    <div class="neznaiu">
+      <img src="Bitmap_desktop.png" alt="" class="img" />
+
+      <div class="text">
+        <h2>Lorem, ipsum dolor.</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur, <br />
+          adipisicing elit. Impedit numquam quo <br />
+          ratione, sint et cumque.
+        </p>
+
+        <button class="viol3">Download <span>1v.3</span></button>
+      </div>
+    </div>
+  </body>
+</html>
